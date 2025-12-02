@@ -18,9 +18,8 @@ void app_main(void)
 {
     /* Configure the peripheral according to the LED type */
     configure_led();
-    init_adc();
+    init_adc_button();
     while (1) {
-        read_humantouch();
         /* Toggle the LED state */
         vTaskDelay(ADC_PERIOD_MS / portTICK_PERIOD_MS);
     }

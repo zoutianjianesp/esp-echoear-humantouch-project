@@ -4,9 +4,7 @@
 extern "C" {
 #endif
 
-void init_adc(void);
-void deinit_adc(void);
-void read_humantouch(void);
+void init_adc_button(void);
 void configure_led(void);
 #ifdef __cplusplus
 }

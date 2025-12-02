@@ -2,12 +2,18 @@
 #include "humantouch.h"
 #include "led_strip.h"
 #include "sdkconfig.h"
-#include "esp_adc/adc_oneshot.h"
-#include "esp_adc/adc_cali.h"
-#include "esp_adc/adc_cali_scheme.h"
-#include "soc/soc_caps.h"
-#include "driver/gpio.h"
+#include <inttypes.h>
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+#include "freertos/queue.h"
+#include "freertos/timers.h"
+#include "freertos/semphr.h"
+#include "freertos/event_groups.h"
+#include "esp_idf_version.h"
 #include "esp_log.h"
+#include "unity.h"
+#include "iot_button.h"
+#include "button_adc.h"
 
 /* Use project configuration menu (idf.py menuconfig) to choose the GPIO to blink,
    or you can edit the following line and set a number here.
@@ -22,115 +28,8 @@ static uint8_t s_led_state = 0;
 
 static led_strip_handle_t led_strip;
 
-#define EXAMPLE_ADC1_CHAN0          ADC_CHANNEL_2
-#define EXAMPLE_ADC1_CHAN1          ADC_CHANNEL_3
-
-#define EXAMPLE_ADC_ATTEN           ADC_ATTEN_DB_12
-
-#define HUMANTOUCH_THRESHOLD 500
-
-static int adc_raw[2][10];
-static int voltage[2][10];
-
-static adc_oneshot_unit_handle_t adc1_handle;
-static adc_cali_handle_t adc1_cali_chan0_handle = NULL;
-static adc_cali_handle_t adc1_cali_chan1_handle = NULL;
-static bool do_calibration1_chan0;
-static bool do_calibration1_chan1;
-
-static bool example_adc_calibration_init(adc_unit_t unit, adc_channel_t channel, adc_atten_t atten, adc_cali_handle_t *out_handle)
-{
-    adc_cali_handle_t handle = NULL;
-    esp_err_t ret = ESP_FAIL;
-    bool calibrated = false;
-
-#if ADC_CALI_SCHEME_CURVE_FITTING_SUPPORTED
-    if (!calibrated) {
-        ESP_LOGI(TAG, "calibration scheme version is %s", "Curve Fitting");
-        adc_cali_curve_fitting_config_t cali_config = {
-            .unit_id = unit,
-            .chan = channel,
-            .atten = atten,
-            .bitwidth = ADC_BITWIDTH_DEFAULT,
-        };
-        ret = adc_cali_create_scheme_curve_fitting(&cali_config, &handle);
-        if (ret == ESP_OK) {
-            calibrated = true;
-        }
-    }
-#endif
-
-#if ADC_CALI_SCHEME_LINE_FITTING_SUPPORTED
-    if (!calibrated) {
-        ESP_LOGI(TAG, "calibration scheme version is %s", "Line Fitting");
-        adc_cali_line_fitting_config_t cali_config = {
-            .unit_id = unit,
-            .atten = atten,
-            .bitwidth = ADC_BITWIDTH_DEFAULT,
-        };
-        ret = adc_cali_create_scheme_line_fitting(&cali_config, &handle);
-        if (ret == ESP_OK) {
-            calibrated = true;
-        }
-    }
-#endif
-
-    *out_handle = handle;
-    if (ret == ESP_OK) {
-        ESP_LOGI(TAG, "Calibration Success");
-    } else if (ret == ESP_ERR_NOT_SUPPORTED || !calibrated) {
-        ESP_LOGW(TAG, "eFuse not burnt, skip software calibration");
-    } else {
-        ESP_LOGE(TAG, "Invalid arg or no memory");
-    }
-
-    return calibrated;
-}
-
-static void example_adc_calibration_deinit(adc_cali_handle_t handle)
-{
-#if ADC_CALI_SCHEME_CURVE_FITTING_SUPPORTED
-    ESP_LOGI(TAG, "deregister %s calibration scheme", "Curve Fitting");
-    ESP_ERROR_CHECK(adc_cali_delete_scheme_curve_fitting(handle));
-
-#elif ADC_CALI_SCHEME_LINE_FITTING_SUPPORTED
-    ESP_LOGI(TAG, "deregister %s calibration scheme", "Line Fitting");
-    ESP_ERROR_CHECK(adc_cali_delete_scheme_line_fitting(handle));
-#endif
-}
-
-void init_adc(void)
-{
-
-    adc_oneshot_unit_init_cfg_t init_config1 = {
-        .unit_id = ADC_UNIT_1,
-    };
-    ESP_ERROR_CHECK(adc_oneshot_new_unit(&init_config1, &adc1_handle));
-
-    //-------------ADC1 Config---------------//
-    adc_oneshot_chan_cfg_t config = {
-        .atten = EXAMPLE_ADC_ATTEN,
-        .bitwidth = ADC_BITWIDTH_DEFAULT,
-    };
-    ESP_ERROR_CHECK(adc_oneshot_config_channel(adc1_handle, EXAMPLE_ADC1_CHAN0, &config));
-    ESP_ERROR_CHECK(adc_oneshot_config_channel(adc1_handle, EXAMPLE_ADC1_CHAN1, &config));
-
-    //-------------ADC1 Calibration Init---------------//
-
-    do_calibration1_chan0 = example_adc_calibration_init(ADC_UNIT_1, EXAMPLE_ADC1_CHAN0, EXAMPLE_ADC_ATTEN, &adc1_cali_chan0_handle);
-    do_calibration1_chan1 = example_adc_calibration_init(ADC_UNIT_1, EXAMPLE_ADC1_CHAN1, EXAMPLE_ADC_ATTEN, &adc1_cali_chan1_handle);
-}
-
-void deinit_adc(void)
-{
-    ESP_ERROR_CHECK(adc_oneshot_del_unit(adc1_handle));
-    if (do_calibration1_chan0) {
-        example_adc_calibration_deinit(adc1_cali_chan0_handle);
-    }
-    if (do_calibration1_chan1) {
-        example_adc_calibration_deinit(adc1_cali_chan1_handle);
-    }
-}
+#define ADC_BTN_MIN 1000
+#define ADC_BTN_MAX 4095
 
 static void blink_led(void)
 {
@@ -144,6 +43,36 @@ static void blink_led(void)
         /* Set all LED off to clear all pixels */
         led_strip_clear(led_strip);
     }
+}
+
+static void button_event_cb(void *arg, void *data)
+{
+    button_event_t event = iot_button_get_event(arg);
+    ESP_LOGI(TAG, "BTN[%d] %s", (int)data, iot_button_get_event_str(event));
+    if (event == BUTTON_PRESS_DOWN) {
+        s_led_state = 1;
+    } else if (event == BUTTON_PRESS_UP) {
+        s_led_state = 0;
+    }
+    blink_led();
+}
+
+void init_adc_button(void)
+{
+    const button_config_t btn_cfg = {0};
+    button_adc_config_t btn_adc_cfg = {
+        .unit_id = ADC_UNIT_1,
+        .adc_channel = 3,
+    };
+
+    button_handle_t btn = NULL;
+    btn_adc_cfg.min = ADC_BTN_MIN;
+    btn_adc_cfg.max = ADC_BTN_MAX;
+    esp_err_t ret = iot_button_new_adc_device(&btn_cfg, &btn_adc_cfg, &btn);
+    TEST_ASSERT(ret == ESP_OK);
+    TEST_ASSERT_NOT_NULL(btn);
+    iot_button_register_cb(btn, BUTTON_PRESS_DOWN, NULL, button_event_cb, (void *)1);
+    iot_button_register_cb(btn, BUTTON_PRESS_UP, NULL, button_event_cb, (void *)1);
 }
 
 void configure_led(void)
@@ -192,21 +121,3 @@ static void configure_led(void)
 #else
 #error "unsupported LED type"
 #endif
-
-void read_humantouch(void)
-{
-    ESP_ERROR_CHECK(adc_oneshot_read(adc1_handle, EXAMPLE_ADC1_CHAN1, &adc_raw[0][1]));
-    if (do_calibration1_chan1) {
-        ESP_ERROR_CHECK(adc_cali_raw_to_voltage(adc1_cali_chan1_handle, adc_raw[0][1], &voltage[0][1]));
-        //ESP_LOGI(TAG, "ADC%d Channel[%d] Cali Voltage: %d mV", ADC_UNIT_1 + 1, EXAMPLE_ADC1_CHAN1, voltage[0][1]);
-        if (voltage[0][1] > HUMANTOUCH_THRESHOLD && s_led_state == 0) {
-            s_led_state = 1;
-            blink_led();
-            ESP_LOGI(TAG, "ADC%d Channel[%d] Cali Voltage: %d mV. LED On", ADC_UNIT_1 + 1, EXAMPLE_ADC1_CHAN1, voltage[0][1]);
-        } else if (voltage[0][1] < HUMANTOUCH_THRESHOLD && s_led_state == 1) {
-            s_led_state = 0;
-            blink_led();
-            ESP_LOGI(TAG, "ADC%d Channel[%d] Cali Voltage: %d mV. LED Off", ADC_UNIT_1 + 1, EXAMPLE_ADC1_CHAN1, voltage[0][1]);
-        }
-    }
-}
