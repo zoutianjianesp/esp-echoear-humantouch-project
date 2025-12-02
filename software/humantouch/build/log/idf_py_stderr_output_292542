@@ -1,4 +1,0 @@
-Command: make -j 22 all
-/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c:15:20: warning: 'TAG' defined but not used [-Wunused-variable]
-   15 | static const char *TAG = "example";
-      |                    ^~~

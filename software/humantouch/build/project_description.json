@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "blink",
-    "project_version":    "e59108d-dirty",
+    "project_version":    "0b5deeb-dirty",
     "project_path":       "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch",
     "idf_path":           "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf",
     "build_dir":          "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build",

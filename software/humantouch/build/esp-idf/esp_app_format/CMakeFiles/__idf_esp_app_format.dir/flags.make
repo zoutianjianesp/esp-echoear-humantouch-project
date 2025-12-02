@@ -8,5 +8,5 @@ C_INCLUDES = -I/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/sof
 
 C_FLAGS = -march=rv32imc_zicsr_zifencei  -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -nostartfiles -Og -fno-shrink-wrap -fmacro-prefix-map=/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch=. -fmacro-prefix-map=/home/zoutianjian/esp/esp-idf-v5.5/esp-idf=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu17 -Wno-old-style-declaration
 
-# Custom defines: esp-idf/esp_app_format/CMakeFiles/__idf_esp_app_format.dir/esp_app_desc.c.obj_DEFINES = PROJECT_VER="e59108d-dirty"; PROJECT_NAME="blink"
+# Custom defines: esp-idf/esp_app_format/CMakeFiles/__idf_esp_app_format.dir/esp_app_desc.c.obj_DEFINES = PROJECT_VER="0b5deeb-dirty"; PROJECT_NAME="blink"
 
