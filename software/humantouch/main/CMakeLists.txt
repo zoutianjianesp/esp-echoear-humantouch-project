@@ -1,3 +1,3 @@
 idf_component_register(SRCS "humantouch_main.c"
-                       PRIV_REQUIRES esp_adc esp_driver_gpio
+                       PRIV_REQUIRES humantouch
                        INCLUDE_DIRS ".")

@@ -1332,6 +1332,19 @@ __idf_espressif__led_strip/fast:
 .PHONY : __idf_espressif__led_strip/fast
 
 #=============================================================================
+# Target rules for targets named __idf_humantouch
+
+# Build rule for target.
+__idf_humantouch: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 __idf_humantouch
+.PHONY : __idf_humantouch
+
+# fast build rule for target.
+__idf_humantouch/fast:
+	$(MAKE) $(MAKESILENT) -f esp-idf/humantouch/CMakeFiles/__idf_humantouch.dir/build.make esp-idf/humantouch/CMakeFiles/__idf_humantouch.dir/build
+.PHONY : __idf_humantouch/fast
+
+#=============================================================================
 # Target rules for targets named __idf_main
 
 # Build rule for target.
@@ -1456,6 +1469,7 @@ help:
 	@echo "... __idf_freertos"
 	@echo "... __idf_hal"
 	@echo "... __idf_heap"
+	@echo "... __idf_humantouch"
 	@echo "... __idf_log"
 	@echo "... __idf_main"
 	@echo "... __idf_mbedtls"

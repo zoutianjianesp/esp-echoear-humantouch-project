@@ -94,82 +94,8 @@ esp-idf/main/CMakeFiles/__idf_main.dir/humantouch_main.c.obj: ../main/humantouch
   /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/stream_buffer.h \
   /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/event_groups.h \
   /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/timers.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_gpio/include/driver/gpio.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/hal/include/hal/gpio_types.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/soc/esp32c3/include/soc/gpio_num.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_rom/include/esp_rom_gpio.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/soc/esp32c3/include/soc/gpio_pins.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_gpio/include/driver/gpio_etm.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_hw_support/include/esp_etm.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_config.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_level.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_color.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_buffer.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_timestamp.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_write.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_format.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_args.h \
-  /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/string.h \
-  /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/strings.h \
-  /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/sys/string.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_attr.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_private/log_attr.h \
-  ../managed_components/espressif__led_strip/include/led_strip.h \
-  ../managed_components/espressif__led_strip/include/led_strip_rmt.h \
-  ../managed_components/espressif__led_strip/include/led_strip_types.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_rmt/include/driver/rmt_types.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/hal/include/hal/rmt_types.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/soc/esp32c3/include/soc/clk_tree_defs.h \
-  ../managed_components/espressif__led_strip/include/led_strip_spi.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_spi/include/driver/spi_master.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/hal/include/hal/spi_types.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_spi/include/driver/spi_common.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_system/include/esp_ipc.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_adc/include/esp_adc/adc_oneshot.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/hal/include/hal/adc_types.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_adc/include/esp_adc/adc_cali.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_adc/include/esp_adc/adc_cali_scheme.h \
-  /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_adc/esp32c3/include/adc_cali_schemes.h
+  ../components/humantouch/include/humantouch.h
 
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_adc/esp32c3/include/adc_cali_schemes.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_adc/include/esp_adc/adc_cali.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/hal/include/hal/adc_types.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_adc/include/esp_adc/adc_oneshot.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_spi/include/driver/spi_common.h:
-
-../managed_components/espressif__led_strip/include/led_strip_types.h:
-
-../managed_components/espressif__led_strip/include/led_strip_rmt.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_private/log_attr.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_attr.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/soc/esp32c3/include/soc/clk_tree_defs.h:
-
-/home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/sys/string.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_args.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_format.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_timestamp.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_buffer.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_config.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_gpio/include/driver/gpio_etm.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_gpio/include/driver/gpio.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_color.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/message_buffer.h:
 
@@ -203,11 +129,7 @@ esp-idf/main/CMakeFiles/__idf_main.dir/humantouch_main.c.obj: ../main/humantouch
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_common/include/esp_err.h:
 
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_system/include/esp_ipc.h:
-
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_hw_support/include/esp_intr_alloc.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_rom/include/esp_rom_gpio.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/riscv/include/riscv/csr_pie.h:
 
@@ -217,11 +139,7 @@ esp-idf/main/CMakeFiles/__idf_main.dir/humantouch_main.c.obj: ../main/humantouch
 
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/alloca.h:
 
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/hal/include/hal/rmt_types.h:
-
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos/config/riscv/include/freertos/FreeRTOSConfig_arch.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_level.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/deprecated_definitions.h:
 
@@ -231,15 +149,7 @@ esp-idf/main/CMakeFiles/__idf_main.dir/humantouch_main.c.obj: ../main/humantouch
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/soc/esp32c3/register/soc/interrupt_core0_reg.h:
 
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/soc/esp32c3/include/soc/gpio_num.h:
-
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/soc/esp32c3/include/soc/soc.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/hal/include/hal/spi_types.h:
-
-/home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/string.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_hw_support/include/esp_etm.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/event_groups.h:
 
@@ -255,11 +165,7 @@ esp-idf/main/CMakeFiles/__idf_main.dir/humantouch_main.c.obj: ../main/humantouch
 
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/_ansi.h:
 
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log.h:
-
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/lib/gcc/riscv32-esp-elf/14.2.0/include/stdarg.h:
-
-../managed_components/espressif__led_strip/include/led_strip.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/timers.h:
 
@@ -285,10 +191,6 @@ config/sdkconfig.h:
 
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/sys/_locale.h:
 
-../managed_components/espressif__led_strip/include/led_strip_spi.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/hal/include/hal/gpio_types.h:
-
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/newlib.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_hw_support/include/esp_cpu.h:
@@ -301,15 +203,11 @@ config/sdkconfig.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/newlib/platform_include/sys/lock.h:
 
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_adc/include/esp_adc/adc_cali_scheme.h:
-
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/_newlib_version.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_common/include/esp_attr.h:
 
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/lib/gcc/riscv32-esp-elf/14.2.0/include/stddef.h:
-
-/home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/strings.h:
 
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/sys/_stdint.h:
 
@@ -335,6 +233,8 @@ config/sdkconfig.h:
 
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/sys/features.h:
 
+../components/humantouch/include/humantouch.h:
+
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/machine/_default_types.h:
 
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/assert.h:
@@ -345,15 +245,11 @@ config/sdkconfig.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/FreeRTOS.h:
 
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_spi/include/driver/spi_master.h:
-
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos/config/include/freertos/FreeRTOSConfig.h:
 
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/limits.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/portable.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_rmt/include/driver/rmt_types.h:
 
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/machine/param.h:
 
@@ -369,13 +265,9 @@ config/sdkconfig.h:
 
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/sys/syslimits.h:
 
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/soc/esp32c3/include/soc/gpio_pins.h:
-
 /home/zoutianjian/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20250730/riscv32-esp-elf/riscv32-esp-elf/include/machine/endian.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/riscv/include/riscv/encoding.h:
-
-/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log/include/esp_log_write.h:
 
 /home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_common/include/esp_idf_version.h:
 

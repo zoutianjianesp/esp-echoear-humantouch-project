@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "blink",
-    "project_version":    "1",
+    "project_version":    "e59108d-dirty",
     "project_path":       "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch",
     "idf_path":           "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf",
     "build_dir":          "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build",
@@ -25,8 +25,8 @@
         "COMPONENT_KCONFIGS_PROJBUILD" : "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/bootloader/Kconfig.projbuild;/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_app_format/Kconfig.projbuild;/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_rom/Kconfig.projbuild;/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esptool_py/Kconfig.projbuild;/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/partition_table/Kconfig.projbuild;/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/Kconfig.projbuild"
     },
     "common_component_reqs": [ "cxx", "newlib", "freertos", "esp_hw_support", "heap", "log", "soc", "hal", "esp_rom", "esp_common", "esp_system", "riscv" ],
-    "build_components" : [ "app_update", "bootloader", "bootloader_support", "cxx", "driver", "efuse", "esp_adc", "esp_app_format", "esp_bootloader_format", "esp_common", "esp_driver_ana_cmpr", "esp_driver_bitscrambler", "esp_driver_dac", "esp_driver_gpio", "esp_driver_gptimer", "esp_driver_i2c", "esp_driver_i2s", "esp_driver_ledc", "esp_driver_mcpwm", "esp_driver_parlio", "esp_driver_pcnt", "esp_driver_rmt", "esp_driver_sdio", "esp_driver_sdm", "esp_driver_sdmmc", "esp_driver_sdspi", "esp_driver_spi", "esp_driver_tsens", "esp_driver_twai", "esp_driver_uart", "esp_driver_usb_serial_jtag", "esp_hw_support", "esp_mm", "esp_partition", "esp_pm", "esp_ringbuf", "esp_rom", "esp_security", "esp_system", "esp_timer", "espressif__led_strip", "esptool_py", "freertos", "hal", "heap", "log", "main", "mbedtls", "newlib", "partition_table", "pthread", "riscv", "sdmmc", "soc", "spi_flash", "" ],
-    "build_component_paths" : [ "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/app_update", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/bootloader", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/bootloader_support", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/cxx", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/driver", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/efuse", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_adc", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_app_format", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_bootloader_format", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_common", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_ana_cmpr", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_bitscrambler", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_dac", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_gpio", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_gptimer", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_i2c", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_i2s", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_ledc", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_mcpwm", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_parlio", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_pcnt", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_rmt", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_sdio", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_sdm", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_sdmmc", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_sdspi", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_spi", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_tsens", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_twai", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_uart", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_usb_serial_jtag", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_hw_support", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_mm", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_partition", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_pm", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_ringbuf", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_rom", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_security", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_system", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_timer", "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/managed_components/espressif__led_strip", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esptool_py", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/hal", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/heap", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log", "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/mbedtls", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/newlib", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/partition_table", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/pthread", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/riscv", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/sdmmc", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/soc", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/spi_flash", "" ],
+    "build_components" : [ "app_update", "bootloader", "bootloader_support", "cxx", "driver", "efuse", "esp_adc", "esp_app_format", "esp_bootloader_format", "esp_common", "esp_driver_ana_cmpr", "esp_driver_bitscrambler", "esp_driver_dac", "esp_driver_gpio", "esp_driver_gptimer", "esp_driver_i2c", "esp_driver_i2s", "esp_driver_ledc", "esp_driver_mcpwm", "esp_driver_parlio", "esp_driver_pcnt", "esp_driver_rmt", "esp_driver_sdio", "esp_driver_sdm", "esp_driver_sdmmc", "esp_driver_sdspi", "esp_driver_spi", "esp_driver_tsens", "esp_driver_twai", "esp_driver_uart", "esp_driver_usb_serial_jtag", "esp_hw_support", "esp_mm", "esp_partition", "esp_pm", "esp_ringbuf", "esp_rom", "esp_security", "esp_system", "esp_timer", "espressif__led_strip", "esptool_py", "freertos", "hal", "heap", "humantouch", "log", "main", "mbedtls", "newlib", "partition_table", "pthread", "riscv", "sdmmc", "soc", "spi_flash", "" ],
+    "build_component_paths" : [ "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/app_update", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/bootloader", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/bootloader_support", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/cxx", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/driver", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/efuse", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_adc", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_app_format", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_bootloader_format", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_common", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_ana_cmpr", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_bitscrambler", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_dac", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_gpio", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_gptimer", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_i2c", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_i2s", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_ledc", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_mcpwm", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_parlio", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_pcnt", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_rmt", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_sdio", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_sdm", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_sdmmc", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_sdspi", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_spi", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_tsens", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_twai", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_uart", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_driver_usb_serial_jtag", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_hw_support", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_mm", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_partition", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_pm", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_ringbuf", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_rom", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_security", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_system", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esp_timer", "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/managed_components/espressif__led_strip", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/esptool_py", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/freertos", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/hal", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/heap", "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/components/humantouch", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/log", "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/mbedtls", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/newlib", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/partition_table", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/pthread", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/riscv", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/sdmmc", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/soc", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/spi_flash", "" ],
     "build_component_info" : {
         "app_update": {
             "alias": "idf::app_update",
@@ -703,6 +703,21 @@
             "sources": [ "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/heap/heap_caps_base.c", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/heap/heap_caps.c", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/heap/heap_caps_init.c", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/heap/multi_heap.c", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/heap/tlsf/tlsf.c", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/heap/port/memory_layout_utils.c", "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/components/heap/port/esp32c3/memory_layout.c" ],
             "include_dirs": [ "include", "tlsf" ]
         },
+        "humantouch": {
+            "alias": "idf::humantouch",
+            "target": "___idf_humantouch",
+            "prefix": "idf",
+            "dir": "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/components/humantouch",
+            "type": "LIBRARY",
+            "lib": "__idf_humantouch",
+            "reqs": [],
+            "priv_reqs": [ "esp_adc", "esp_driver_gpio", "espressif__led_strip" ],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/humantouch/libhumantouch.a",
+            "sources": [ "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/components/humantouch/humantouch.c" ],
+            "include_dirs": [ "include" ]
+        },
         "log": {
             "alias": "idf::log",
             "target": "___idf_log",
@@ -726,7 +741,7 @@
             "type": "LIBRARY",
             "lib": "__idf_main",
             "reqs": [],
-            "priv_reqs": [ "esp_adc", "esp_driver_gpio", "espressif__led_strip" ],
+            "priv_reqs": [ "humantouch", "espressif__led_strip" ],
             "managed_reqs": [],
             "managed_priv_reqs": [ "espressif__led_strip" ],
             "file": "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/main/libmain.a",
@@ -2158,10 +2173,22 @@
             "dir": "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main",
             "lib": "__idf_main",
             "reqs": [],
-            "priv_reqs": [ "esp_adc", "esp_driver_gpio", "espressif__led_strip" ],
+            "priv_reqs": [ "humantouch", "espressif__led_strip" ],
             "managed_reqs": [],
             "managed_priv_reqs": [ "espressif__led_strip" ],
             "include_dirs": [ "." ]
+        },
+        "humantouch": {
+            "alias": "idf::humantouch",
+            "target": "___idf_humantouch",
+            "prefix": "idf",
+            "dir": "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/components/humantouch",
+            "lib": "__idf_humantouch",
+            "reqs": [],
+            "priv_reqs": [ "esp_adc", "esp_driver_gpio", "espressif__led_strip" ],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "include_dirs": [ "include" ]
         },
         "espressif__led_strip": {
             "alias": "idf::espressif__led_strip",

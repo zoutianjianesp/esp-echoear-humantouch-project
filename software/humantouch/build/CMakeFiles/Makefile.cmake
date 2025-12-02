@@ -155,6 +155,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/tools/kconfig_new/confgen.py"
   "/home/zoutianjian/esp/esp-idf-v5.5/esp-idf/tools/kconfig_new/config.env.in"
   "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/.git/HEAD"
+  "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/.git/refs/heads/main"
   "../CMakeLists.txt"
   "CMakeFiles/3.22.1/CMakeASMCompiler.cmake"
   "CMakeFiles/3.22.1/CMakeCCompiler.cmake"
@@ -173,6 +174,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "flash_args"
   "flash_args.in"
   "ldgen_libraries.in"
+  "../components/humantouch/CMakeLists.txt"
   "../main/CMakeLists.txt"
   "../main/idf_component.yml"
   "../managed_components/espressif__led_strip/CMakeLists.txt"
@@ -228,6 +230,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "CMakeFiles/git-data/head-ref"
   "CMakeFiles/git-data/HEAD"
   "CMakeFiles/git-data/grabRef.cmake"
+  "CMakeFiles/git-data/head-ref"
   "config.env"
   "bootloader-prefix/tmp/bootloader-cfgcmd.txt"
   "gdbinit/symbols"
@@ -314,6 +317,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "esp-idf/driver/CMakeFiles/CMakeDirectoryInformation.cmake"
   "esp-idf/esp_adc/CMakeFiles/CMakeDirectoryInformation.cmake"
   "esp-idf/espressif__led_strip/CMakeFiles/CMakeDirectoryInformation.cmake"
+  "esp-idf/humantouch/CMakeFiles/CMakeDirectoryInformation.cmake"
   "esp-idf/main/CMakeFiles/CMakeDirectoryInformation.cmake"
   )
 
@@ -409,5 +413,6 @@ set(CMAKE_DEPEND_INFO_FILES
   "esp-idf/driver/CMakeFiles/__idf_driver.dir/DependInfo.cmake"
   "esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/DependInfo.cmake"
   "esp-idf/espressif__led_strip/CMakeFiles/__idf_espressif__led_strip.dir/DependInfo.cmake"
+  "esp-idf/humantouch/CMakeFiles/__idf_humantouch.dir/DependInfo.cmake"
   "esp-idf/main/CMakeFiles/__idf_main.dir/DependInfo.cmake"
   )

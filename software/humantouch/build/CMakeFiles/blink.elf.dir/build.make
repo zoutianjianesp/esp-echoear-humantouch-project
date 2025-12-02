@@ -139,7 +139,9 @@ blink.elf: esp-idf/esp_driver_twai/libesp_driver_twai.a
 blink.elf: esp-idf/driver/libdriver.a
 blink.elf: esp-idf/esp_adc/libesp_adc.a
 blink.elf: esp-idf/espressif__led_strip/libespressif__led_strip.a
+blink.elf: esp-idf/humantouch/libhumantouch.a
 blink.elf: esp-idf/main/libmain.a
+blink.elf: esp-idf/humantouch/libhumantouch.a
 blink.elf: esp-idf/esp_adc/libesp_adc.a
 blink.elf: esp-idf/driver/libdriver.a
 blink.elf: esp-idf/esp_driver_gptimer/libesp_driver_gptimer.a

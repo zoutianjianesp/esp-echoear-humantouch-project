@@ -56,6 +56,7 @@ set(CMAKE_TARGET_LINKED_INFO_FILES
   "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/driver/CMakeFiles/__idf_driver.dir/DependInfo.cmake"
   "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/DependInfo.cmake"
   "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/espressif__led_strip/CMakeFiles/__idf_espressif__led_strip.dir/DependInfo.cmake"
+  "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/humantouch/CMakeFiles/__idf_humantouch.dir/DependInfo.cmake"
   "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/main/CMakeFiles/__idf_main.dir/DependInfo.cmake"
   "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/DependInfo.cmake"
   "/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/DependInfo.cmake"

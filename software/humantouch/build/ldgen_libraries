@@ -87,6 +87,8 @@
 /home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/esp_adc/libesp_adc.a
 /home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/driver/libdriver.a
 /home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/espressif__led_strip/libespressif__led_strip.a
-/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/main/libmain.a
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/humantouch/libhumantouch.a
 /home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/esp_adc/libesp_adc.a
 /home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/espressif__led_strip/libespressif__led_strip.a
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/main/libmain.a
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/humantouch/libhumantouch.a

@@ -1,7 +1,0 @@
-Command: make -j 22 all
-/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c:84:13: warning: 'blink_led' defined but not used [-Wunused-function]
-   84 | static void blink_led(void)
-      |             ^~~~~~~~~
-/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c:73:13: warning: 'deinit_adc' defined but not used [-Wunused-function]
-   73 | static void deinit_adc(void)
-      |             ^~~~~~~~~~

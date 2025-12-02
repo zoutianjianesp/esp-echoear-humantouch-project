@@ -496,6 +496,13 @@
 /home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/espressif__led_strip/CMakeFiles/install.dir
 /home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/espressif__led_strip/CMakeFiles/install/local.dir
 /home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/espressif__led_strip/CMakeFiles/install/strip.dir
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/humantouch/CMakeFiles/__idf_humantouch.dir
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/humantouch/CMakeFiles/edit_cache.dir
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/humantouch/CMakeFiles/rebuild_cache.dir
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/humantouch/CMakeFiles/list_install_components.dir
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/humantouch/CMakeFiles/install.dir
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/humantouch/CMakeFiles/install/local.dir
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/humantouch/CMakeFiles/install/strip.dir
 /home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/main/CMakeFiles/__idf_main.dir
 /home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/main/CMakeFiles/edit_cache.dir
 /home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/build/esp-idf/main/CMakeFiles/rebuild_cache.dir
