@@ -1,0 +1,8 @@
+Command: make -j 22 all
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c:12:10: fatal error: driver/gpio.h: No such file or directory
+   12 | #include "driver/gpio.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [esp-idf/main/CMakeFiles/__idf_main.dir/build.make:76: esp-idf/main/CMakeFiles/__idf_main.dir/humantouch_main.c.obj] Error 1
+make[1]: *** [CMakeFiles/Makefile2:3776: esp-idf/main/CMakeFiles/__idf_main.dir/all] Error 2
+make: *** [Makefile:136: all] Error 2

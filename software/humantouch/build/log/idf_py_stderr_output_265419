@@ -1,0 +1,4 @@
+Command: make -j 22 all
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c:75:13: warning: 'deinit_adc' defined but not used [-Wunused-function]
+   75 | static void deinit_adc(void)
+      |             ^~~~~~~~~~

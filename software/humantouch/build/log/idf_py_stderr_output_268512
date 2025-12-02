@@ -1,0 +1,23 @@
+Command: make -j 22 all
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c: In function 'read_humantouch':
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c:83:13: error: implicit declaration of function 'blink_led' [-Wimplicit-function-declaration]
+   83 |             blink_led();
+      |             ^~~~~~~~~
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c: At top level:
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c:104:13: warning: conflicting types for 'blink_led'; have 'void(void)'
+  104 | static void blink_led(void)
+      |             ^~~~~~~~~
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c:104:13: error: static declaration of 'blink_led' follows non-static declaration
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c:83:13: note: previous implicit declaration of 'blink_led' with type 'void(void)'
+   83 |             blink_led();
+      |             ^~~~~~~~~
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c:104:13: warning: 'blink_led' defined but not used [-Wunused-function]
+  104 | static void blink_led(void)
+      |             ^~~~~~~~~
+/home/zoutianjian/esp/projects/esp-echoear-humantouch-project/software/humantouch/main/humantouch_main.c:93:13: warning: 'deinit_adc' defined but not used [-Wunused-function]
+   93 | static void deinit_adc(void)
+      |             ^~~~~~~~~~
+make[2]: *** [esp-idf/main/CMakeFiles/__idf_main.dir/build.make:76: esp-idf/main/CMakeFiles/__idf_main.dir/humantouch_main.c.obj] Error 1
+make[1]: *** [CMakeFiles/Makefile2:3776: esp-idf/main/CMakeFiles/__idf_main.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+make: *** [Makefile:136: all] Error 2
